@@ -1,6 +1,6 @@
 # Photography Portfolio Backend
 
-Repository contains the backend source code for yanchengqiu.com.
+Repository contains the backend source code for yanchengqiu.com. Features dynamically compressed media, served from Cloudinary.
 
 ## Tech Stack & Architecture
 * **Runtime Environment:** Node.js (v22.x)
